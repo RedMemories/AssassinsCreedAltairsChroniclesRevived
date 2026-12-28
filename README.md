@@ -4,9 +4,7 @@
 
 > Assassin's Creed is a trademark of Ubisoft. The mobile game is by Gameloft. This is a non-commercial fan project, not affiliated with Ubisoft or Gameloft. The game was pulled from the stores years ago.
 
-## Status: 100%
-
-`████████████████████` **All 52 steps in my plan are done.** The game installs, starts and plays, and all 14 levels open.
+## Download
 
 **[⬇ Download the latest version](https://github.com/RedMemories/AssassinsCreedAltairsChroniclesRevived/releases/latest)**
 
