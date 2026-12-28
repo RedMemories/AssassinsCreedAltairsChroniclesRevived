@@ -6,7 +6,12 @@
 
 ## Status: 100%
 
-`████████████████████` **All 52 steps in my plan are done.** The game installs, starts and plays, and all 14 levels open. The download isn't up yet: it will be on the [releases page](https://github.com/RedMemories/AssassinsCreedAltairsChroniclesRevived/releases).
+`████████████████████` **All 52 steps in my plan are done.** The game installs, starts and plays, and all 14 levels open.
+
+**[⬇ Download the latest version](https://github.com/RedMemories/AssassinsCreedAltairsChroniclesRevived/releases/latest)**
+
+- **First install:** `AltairRevived.apk`, game data included.
+- **Updates:** `AltairRevived-update.apk`, installed over the game. Your saves are kept.
 
 ## What I did
 
@@ -59,7 +64,7 @@ In menus and minigames the stick moves a pointer: **A** taps (hold it to drag) a
 
 What I haven't done yet: play the whole story from start to finish, and try real controllers. So far I've only used a simulated Xbox controller.
 
-It will need a 64-bit Android phone with **Android 10 or newer**.
+It needs a 64-bit Android phone with **Android 10 or newer**.
 
 [![Village](screenshots/village.png)](screenshots/village.png)
 
