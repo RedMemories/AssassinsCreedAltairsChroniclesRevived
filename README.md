@@ -4,15 +4,9 @@
 
 > Assassin's Creed is a trademark of Ubisoft. The mobile game is by Gameloft. This is a non-commercial fan project, not affiliated with Ubisoft or Gameloft. The game was pulled from the stores years ago.
 
-## Status: 94%
+## Status: 100%
 
-`███████████████████░` **49 of the 52 steps in my plan are done.** The game installs, starts and plays, and all 14 levels open. There is no download yet: it comes when the last steps are done.
-
-What's left:
-
-- a final listen to music, voices and sound effects
-- a test on a real phone without a Snapdragon chip
-- controller support
+`████████████████████` **All 52 steps in my plan are done.** The game installs, starts and plays, and all 14 levels open. The download isn't up yet: it will be on the [releases page](https://github.com/RedMemories/AssassinsCreedAltairsChroniclesRevived/releases).
 
 ## What I did
 
@@ -28,6 +22,7 @@ Once it was running, I gave it the treatment it deserves on a modern phone:
 - **Textures on every GPU.** The game's textures are in PVRTC, a format only old PowerVR GPUs read: they're decoded on the fly.
 - **No stutter in fights**: sound effects used to freeze the picture for a moment every time one played.
 - **Settings**: long-press the game icon → **Settings**: anti-aliasing (automatic, on or off) and the frame rate limit (60, the screen's maximum up to 120, or 30).
+- **Controller support**: the original only had touch controls. The buttons are listed below.
 - **Crash reports**: if the game crashes or freezes, a report is saved on the phone. Nothing is sent anywhere.
 
 [![Streets](screenshots/streets.png)](screenshots/streets.png)
@@ -40,9 +35,29 @@ The only thing the app will ever ask the internet is whether a new version is ou
 
 [![Shop](screenshots/shop.png)](screenshots/shop.png)
 
+## Controller
+
+| Button | In the game |
+|---|---|
+| Left stick or D-pad | Move (tilt a little to walk, all the way to run) |
+| A | Jump |
+| X / Y | Light / heavy attack |
+| R1 or R2 | Parry |
+| B | Extra action, when the game shows it |
+| L1 | Choose a weapon |
+| L2 | List of moves |
+| Select | Map and upgrades |
+| Start | Pause, or skip a scene |
+
+In menus and minigames the stick moves a pointer: **A** taps (hold it to drag) and **B** goes back. During a scene, **A** moves the dialogue forward.
+
 ## Tested so far
 
-On a phone with a Snapdragon 8 Gen 2 and Android 15: a clean install, a new game, all 14 levels opened one by one, both minigames, the films, the ending, saves, and an update installed over the game. I haven't played the whole story from start to finish yet, and I haven't tried a phone without a Snapdragon chip (MediaTek Dimensity, Exynos, Google Tensor).
+- **Galaxy S26 Ultra** (Android 17): clean install, a new game, both minigames and the controller, at 60 fps.
+- **A phone with a Snapdragon 8 Gen 2** (Android 15): clean install, a new game, all 14 levels opened one by one, both minigames, the films, the ending, saves, and an update installed over the game.
+- **A phone without a Snapdragon chip**: a short play test. It seems to work.
+
+What I haven't done yet: play the whole story from start to finish, and try real controllers. So far I've only used a simulated Xbox controller.
 
 It will need a 64-bit Android phone with **Android 10 or newer**.
 
